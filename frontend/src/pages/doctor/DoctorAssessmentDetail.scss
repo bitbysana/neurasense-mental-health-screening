@@ -1,0 +1,598 @@
+.doctor-assessment-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f1f1ef 0%, #ebedec 50%, #dcdedd 100%);
+  font-family: "Inter", sans-serif;
+  padding: 2rem;
+}
+
+.assessment-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.assessment-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+
+  .back-btn {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: white;
+    border: 1px solid #eef2f4;
+    padding: 8px 16px;
+    border-radius: 40px;
+    font-size: 0.85rem;
+    color: #2d3e3f;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+
+    &:hover {
+      background: #f8f9fa;
+      transform: translateX(-3px);
+    }
+  }
+
+  .header-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #191919, #2c2c2c);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+
+    i {
+      font-size: 2rem;
+      color: white;
+    }
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: #111;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.3px;
+  }
+
+  p {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin: 0;
+  }
+}
+
+.patient-section {
+  background: white;
+  border-radius: 28px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.patient-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #eef2f4;
+  margin-bottom: 1.5rem;
+
+  .patient-avatar {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #191919, #2c2c2c);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    i {
+      font-size: 2.8rem;
+      color: white;
+    }
+
+    img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+  }
+
+  .patient-info {
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #111;
+      margin-bottom: 0.25rem;
+    }
+
+    .patient-role {
+      color: #6c757d;
+      font-size: 0.85rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .patient-meta {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+
+      span {
+        font-size: 0.75rem;
+        color: #8a9b9c;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+
+        i {
+          font-size: 0.7rem;
+          color: #4facfe;
+        }
+      }
+    }
+  }
+}
+
+.assessment-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+
+  .summary-card {
+    background: #f8f9fa;
+    border-radius: 16px;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: all 0.2s;
+
+    &:hover {
+      transform: translateY(-2px);
+      background: #f0f0f0;
+    }
+
+    .card-icon {
+      width: 45px;
+      height: 45px;
+      background: white;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      i {
+        font-size: 1.2rem;
+        color: #191919;
+      }
+    }
+
+    .card-info {
+      flex: 1;
+
+      .label {
+        font-size: 0.65rem;
+        color: #8a9b9c;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .value {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #2d3e3f;
+
+        &.severity {
+          &.severe {
+            color: #ff6b6b;
+          }
+
+          &.moderate {
+            color: #ffa502;
+          }
+
+          &.mild {
+            color: #4facfe;
+          }
+
+          &.normal {
+            color: #2ed573;
+          }
+        }
+      }
+    }
+  }
+}
+
+.ai-summary-section {
+  background: linear-gradient(135deg, #667eea08, #764ba208);
+  border-radius: 24px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #eef2f4;
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+
+    i {
+      font-size: 1.3rem;
+      color: #191919;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0;
+      color: #111;
+    }
+
+    .ai-badge {
+      margin-left: auto;
+      font-size: 0.65rem;
+      background: #19191910;
+      padding: 4px 12px;
+      border-radius: 20px;
+      color: #8a9b9c;
+    }
+  }
+
+  .ai-content {
+    position: relative;
+    padding-left: 2rem;
+
+    .quote-icon {
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 1rem;
+      color: #8a9b9c;
+      opacity: 0.5;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #2d3e3f;
+      line-height: 1.6;
+      margin: 0;
+    }
+  }
+}
+
+.doctor-review-section {
+  background: white;
+  border-radius: 28px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+  .section-header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eef2f4;
+
+    i {
+      font-size: 1.3rem;
+      color: #191919;
+      margin-right: 0.75rem;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0 0 0.25rem 0;
+      color: #111;
+      display: inline-block;
+    }
+
+    p {
+      font-size: 0.8rem;
+      color: #6c757d;
+      margin: 0.5rem 0 0 0;
+    }
+  }
+}
+
+.review-form {
+  .form-group {
+    margin-bottom: 1.5rem;
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #2d3e3f;
+      margin-bottom: 0.5rem;
+
+      i {
+        font-size: 0.9rem;
+        color: #8a9b9c;
+      }
+    }
+
+    textarea {
+      width: 100%;
+      border: 1px solid #eef2f4;
+      border-radius: 16px;
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      font-family: inherit;
+      resize: vertical;
+      transition: all 0.2s;
+
+      &:focus {
+        outline: none;
+        border-color: #a0a8ae;
+        box-shadow: 0 0 0 3px rgba(25, 25, 25, 0.05);
+      }
+
+      &::placeholder {
+        color: #b0b8bc;
+      }
+    }
+
+    .form-hint {
+      display: block;
+      margin-top: 0.5rem;
+      font-size: 0.7rem;
+      color: #8a9b9c;
+    }
+  }
+
+  .form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 1rem;
+
+    .btn-cancel {
+      background: white;
+      border: 1px solid #eef2f4;
+      padding: 10px 24px;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      color: #6c757d;
+      transition: all 0.2s;
+
+      &:hover {
+        background: #f8f9fa;
+        border-color: #d0d5d9;
+      }
+    }
+
+    .btn-submit {
+      background: #191919;
+      border: none;
+      padding: 10px 28px;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+
+      &:hover:not(:disabled) {
+        background: #2c2c2c;
+        transform: translateY(-2px);
+      }
+
+      &:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+      }
+
+      .spinner {
+        width: 16px;
+        height: 16px;
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        border-top-color: white;
+        border-radius: 50%;
+        animation: spin 0.6s linear infinite;
+      }
+    }
+  }
+}
+
+.pdf-section {
+  margin-top: 1rem;
+
+  .pdf-card {
+    background: linear-gradient(135deg, #2ed57310, #2ed57305);
+    border: 1px solid #2ed57330;
+    border-radius: 20px;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+
+    i {
+      font-size: 2rem;
+      color: #ff6b6b;
+    }
+
+    div {
+      flex: 1;
+
+      h4 {
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 0.25rem;
+        color: #111;
+      }
+
+      p {
+        font-size: 0.75rem;
+        color: #6c757d;
+        margin: 0;
+      }
+    }
+
+    .btn-pdf {
+      background: #ff6b6b;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+
+      i {
+        font-size: inherit;
+        color: inherit;
+      }
+
+      &:hover {
+        background: #ff5252;
+        transform: translateY(-2px);
+      }
+    }
+  }
+}
+
+.assessment-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f1f1ef, #ebedec);
+
+  .loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 3px solid #dcdedd;
+    border-top-color: #191919;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+
+  p {
+    margin-top: 1rem;
+    color: #6c757d;
+  }
+}
+
+.assessment-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f1f1ef, #ebedec);
+
+  .error-card {
+    text-align: center;
+    background: white;
+    padding: 3rem;
+    border-radius: 32px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+
+    i {
+      font-size: 3rem;
+      color: #ff6b6b;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: #111;
+    }
+
+    p {
+      color: #6c757d;
+      margin-bottom: 1.5rem;
+    }
+
+    button {
+      background: #191919;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 40px;
+      cursor: pointer;
+
+      &:hover {
+        background: #2c2c2c;
+      }
+    }
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 900px) {
+  .doctor-assessment-page {
+    padding: 1rem;
+  }
+
+  .assessment-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .patient-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .patient-meta {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .assessment-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .assessment-header {
+    .back-btn {
+      position: relative;
+      margin-bottom: 1rem;
+      display: inline-flex;
+    }
+
+    h1 {
+      font-size: 1.4rem;
+    }
+  }
+
+  .form-actions {
+    flex-direction: column;
+
+    .btn-cancel,
+    .btn-submit {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+
+  .pdf-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
