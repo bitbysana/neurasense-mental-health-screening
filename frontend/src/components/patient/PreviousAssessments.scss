@@ -1,0 +1,267 @@
+.previous-assessments {
+  .assessments-header {
+    margin-bottom: 1.5rem;
+
+    h4 {
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      i {
+        color: #191919;
+      }
+    }
+
+    p {
+      font-size: 0.8rem;
+      color: #6c757d;
+      margin: 0;
+    }
+  }
+}
+
+.assessments-timeline {
+  position: relative;
+  padding-left: 2rem;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0.75rem;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #e2e6e9;
+  }
+}
+
+.assessment-card {
+  position: relative;
+  margin-bottom: 1.5rem;
+
+  .timeline-marker {
+    position: absolute;
+    left: -2rem;
+    top: 1rem;
+    width: 12px;
+    height: 12px;
+    background: #191919;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 0 0 2px #e2e6e9;
+  }
+
+  .assessment-content {
+    background: white;
+    border-radius: 20px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  }
+
+  .assessment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    h5 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: #111;
+    }
+
+    .assessment-meta {
+      display: flex;
+      gap: 1rem;
+
+      span {
+        font-size: 0.7rem;
+        color: #8a9b9c;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+    }
+  }
+
+  .assessment-stats {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    .stat-item {
+      background: #f8f9fa;
+      padding: 0.5rem 1rem;
+      border-radius: 12px;
+
+      .stat-label {
+        font-size: 0.7rem;
+        color: #8a9b9c;
+        display: block;
+      }
+
+      .stat-value {
+        font-size: 1rem;
+        font-weight: 600;
+        color: #191919;
+
+        &.result-severe {
+          color: #ff6b6b;
+        }
+
+        &.result-moderate {
+          color: #ffa502;
+        }
+
+        &.result-mild {
+          color: #4facfe;
+        }
+
+        &.result-normal {
+          color: #2ed573;
+        }
+      }
+    }
+  }
+
+  .assessment-summary {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 0.75rem;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+
+    i {
+      color: #191919;
+      font-size: 1rem;
+    }
+
+    p {
+      font-size: 0.8rem;
+      color: #4a5b5c;
+      margin: 0;
+      line-height: 1.4;
+    }
+  }
+
+  .assessment-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+
+    .action-btn {
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+
+      &.view {
+        background: #e2e6e9;
+        color: #2d3e3f;
+
+        &:hover {
+          background: #d0d5d9;
+        }
+      }
+
+      &.chat {
+        background: #191919;
+        color: white;
+
+        &:hover {
+          background: #2c2c2c;
+        }
+      }
+
+      &.session {
+        background: #ffa502;
+        color: white;
+
+        &:hover {
+          background: #e69500;
+        }
+      }
+
+      &.pdf {
+        background: #2ed573;
+        color: white;
+
+        &:hover {
+          background: #27c464;
+        }
+      }
+    }
+  }
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 500;
+
+  &.completed {
+    background: #2ed57320;
+    color: #2ed573;
+  }
+
+  &.pending {
+    background: #ffa50220;
+    color: #ffa502;
+  }
+
+  &.in-progress {
+    background: #19191920;
+    color: #191919;
+  }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 20px;
+
+  i {
+    font-size: 3rem;
+    color: #8a9b9c;
+    margin-bottom: 1rem;
+  }
+
+  h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+  }
+
+  .start-assessment {
+    background: #191919;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 40px;
+    cursor: pointer;
+
+    &:hover {
+      background: #2c2c2c;
+    }
+  }
+}
