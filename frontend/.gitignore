@@ -1,0 +1,12 @@
+.env
+dist/
+dist-ssr/
+node_modules/
+
+*.log
+*.local
+*.tsbuildinfo
+
+.idea/
+.vscode/
+.DS_Store

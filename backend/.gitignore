@@ -1,0 +1,17 @@
+.env
+venv/
+.venv/
+media/
+emails/
+staticfiles/
+__pycache__/
+
+apps/symptoms/neurasense_roberta_triage/
+
+*.log
+*.pyc
+*.sqlite3
+
+.idea/
+.vscode/
+.DS_Store
