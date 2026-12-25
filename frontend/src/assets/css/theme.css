@@ -1,0 +1,132 @@
+:root,
+[data-bs-theme="light"] {
+  --ns-green: #22c55e;
+  --ns-green-dark: #1b9e4b;
+  --ns-ink: #2b2d3b;
+  --ns-muted: #96a0b5;
+  --ns-label: #656d9a;
+  --ns-line: #e2e7f1;
+  --ns-page: #f7f9fb;
+
+  --bs-font-sans-serif: "Be Vietnam Pro", sans-serif;
+  --bs-body-font-size: 0.812rem;
+  --bs-body-color: var(--ns-ink);
+  --bs-body-color-rgb: 43, 45, 59;
+  --bs-body-bg: var(--ns-page);
+  --bs-body-bg-rgb: 247, 249, 251;
+  --bs-secondary-color: var(--ns-muted);
+  --bs-secondary-bg: #fff;
+  --bs-tertiary-bg: #f4f6f9;
+  --bs-border-color: var(--ns-line);
+  --bs-border-radius: 0.4rem;
+
+  --bs-primary: var(--ns-green);
+  --bs-primary-rgb: 34, 197, 94;
+  --bs-link-color: var(--ns-green);
+  --bs-link-color-rgb: 34, 197, 94;
+  --bs-link-hover-color: var(--ns-green-dark);
+  --bs-link-hover-color-rgb: 27, 158, 75;
+  --bs-code-color: #fd3c97;
+}
+
+a {
+  text-decoration: none;
+}
+
+label {
+  color: var(--ns-label);
+  vertical-align: middle;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-bottom: 0.75rem;
+}
+
+h1 {
+  font-size: clamp(1.325rem, 1.325rem + 0.9vw, 2rem);
+}
+
+h2 {
+  font-size: clamp(1.3rem, 1.3rem + 0.6vw, 1.75rem);
+}
+
+h3 {
+  font-size: clamp(1.275rem, 1.275rem + 0.3vw, 1.5rem);
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+h5 {
+  font-size: 1rem;
+}
+
+h6 {
+  font-size: 0.812rem;
+}
+
+.form-label {
+  font-weight: 500;
+}
+
+.form-control {
+  padding: 0.517rem 0.95rem;
+  background-color: #fff;
+  font-size: 0.812rem;
+}
+
+.form-control:focus {
+  border-color: var(--ns-green);
+  background-color: #fff;
+  box-shadow: none;
+}
+
+.btn {
+  --bs-btn-font-size: 0.812rem;
+}
+
+.btn-link {
+  text-decoration: none;
+}
+
+.modal-header {
+  background-color: var(--ns-ink);
+}
+
+.modal-header .modal-title {
+  color: #fff;
+  font-size: 15px;
+}
+
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--bs-body-color);
+
+  margin-bottom: 1.5rem;
+}
+
+.table > :not(caption) > * > * {
+  padding: 0.75rem;
+  border-style: dashed;
+  vertical-align: middle;
+}
+
+.table th {
+  font-weight: 500;
+}
+
+.table tbody tr:last-child > * {
+  border-bottom: none;
+}
+
+.progress {
+  --bs-progress-bar-bg: var(--ns-green);
+
+  background-color: var(--ns-line);
+}
